@@ -495,17 +495,5 @@ kbd { display: inline-grid; place-items: center; min-width: 19px; height: 19px; 
   .parts-list { max-height: 230px; }
   .footer { gap: 8px; flex-direction: column; }
 }
-
-/* Initialization error state */
-.loading-overlay.error .loader {
-  display: none;
-}
-.loading-overlay.error strong {
-  color: #ff765d;
-}
-.loading-overlay.error small {
-  max-width: min(420px, 85%);
-  text-align: center;
-  line-height: 1.6;
-}
-
+/* Loading screen bypassed */
+.loading-overlay { display: none !important; }
